@@ -1,0 +1,9 @@
+services:
+  superadmin-panel:
+    build:
+      context: .
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:5000/api}
+    restart: unless-stopped
+    ports:
+      - "5175:80"
