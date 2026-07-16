@@ -31,7 +31,9 @@ export function AppShell() {
     <div className="flex h-screen w-screen overflow-hidden bg-canvas">
       <aside className="flex w-64 shrink-0 flex-col bg-white px-4 py-5">
         <div className="mb-6 flex items-center gap-2.5 px-1">
-          <img src={mapifyitMark} alt="MapifyIT" className="h-8 w-auto shrink-0 object-contain" />
+          <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary-950">
+            <img src={mapifyitMark} alt="MapifyIT" className="h-7 w-7 object-contain" />
+          </div>
           <div className="min-w-0">
             <h2 className="truncate text-base font-extrabold leading-tight tracking-tight text-ink">MapifyIT</h2>
             <p className="text-xs font-medium text-muted">Super Admin Console</p>
